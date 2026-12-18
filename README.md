@@ -14,3 +14,6 @@ A simple Python-based 1D vertical rocket flight simulator built using Object-Ori
 ├── flight_log.csv     # Output: generated automatically after running
 ├── main_sim.py        # Main simulation script
 └── README.md
+
+Note: this simulation is dependent on mathematical equations. put the value correctly 
+      and simulation will give you calculated simulation results
